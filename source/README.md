@@ -21,6 +21,8 @@ Photos and media images come back from the published site; PDFs and demos are pu
 | Key dates | `ref/keydates.json` | edit (artist, date, kind, title, sub) |
 | Writes | `raw/cal_macy.json`, `raw/cal_stephen.json`, `COLBY_WRITES` in `writes.py` | re-pull calendars, run `writes.py` |
 | Demos / masters | `ref/mgmt.json` → `music` | add a track entry; new audio goes in `src/media/audio/` |
+| Travel (artists' tour book bookings) | `raw/travel_{macy,stephen,colby}.json` → `ref/travel.json` | re-pull each artist's App Data Travel tab, run `tools/pull_travel.py` |
+| Merch reports | `merch.py` → `ref/merch.json`, PDFs in `src/files/` | edit, run `merch.py` |
 | Hero slideshow | `HERO` in `src/app.js`, photos in `src/photos/hero/` | edit |
 
 `mgmt.py` and `keydates.py` were the first imports and are not re-run.

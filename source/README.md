@@ -60,3 +60,11 @@ Personnel (Hyphen staff, admins only, second lock "hyphen" or Face ID): ref/staf
 - Layout: a full-width "Church partners" band at the very bottom of Home (after Settings). Each church (#church-<key>) opens like an artist: hero, At a glance, then tiles Touring / Music / Marketing / Projects / Key dates (#church-<key>-<section>). Music = Drive-playing masters from `ref/church_music.json` (picked from the church album folders) plus release/upload key dates and Drive folders.
 - Source of truth: `tools/churches.py` (edit it, then run it). It writes `ref/churches.json` (partners, dates, key dates, notes) and merges the church entries into `ref/projects.json` (same shared checklist backend as the artists; ids must stay stable) and `ref/mgmt.json` (marketing + Drive folders). Never re-run it without carrying over anything the refresh added to those church entries in the script.
 - Sources: Lauren Sieh's weekly "<Church> Meeting Recap" emails, Fireflies recaps ("Lakewood x Hyphen", "James River Worship - Weekly Call", "Red Worship x Hyphen", "Hyphen Team: Churches"), and the "Red Worship | Tour Launch 2027" sheet 1U3xlAGsWb1rXcjDfvplFAT8nu6S5dXlF1EoQV6grBUE. No budgets, invoices or ticket money in the app.
+
+## Guest lists (Dec 12, 2026)
+One shared list per show. The App Data Apps Script (site/Code.hyphen.gs, live as deployment version 7) reads and writes
+Macy's, Stephen's and colby!'s guests straight from each artist's own tour book App Data sheet (Guests tab), so a guest
+added, approved or removed in either app shows in the other right away. Zach John King has no tour book, so his
+guests live on this App Data sheet's Guests tab. The old macy/stephen rows on that tab are a leftover copy the app no
+longer reads; don't copy guests between sheets. Guests added in the Hyphen app get source "app", so each artist's
+daily refresh files them onto that show's invite sheet like any other app guest.

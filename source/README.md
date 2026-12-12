@@ -39,3 +39,9 @@ Then commit and push the repo, and patch the claude.ai version with `out/index.h
 - Never commit the app password, the api token or the source key.
 - Unreleased audio is only ever published encrypted.
 - No fees or deal terms outside the deals section.
+
+## Sign-in (Dec 12, 2026)
+The GitHub site opens with email sign-in (6-digit code by email), not a password. Build it with the long data key
+(the same DATA_KEY that's in the App Data Apps Script) and an api.json that has "auth": true. Who can sign in is the
+People tab of the App Data sheet, managed in the app (Team + alerts). After changing ref/projects.json, also write it to
+the App Data sheet's "Projects seed" tab (pid, artist, title, due, items JSON) so the 8 AM due-date alerts see it.

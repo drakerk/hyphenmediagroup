@@ -45,3 +45,4 @@ The GitHub site opens with email sign-in (6-digit code by email), not a password
 (the same DATA_KEY that's in the App Data Apps Script) and an api.json that has "auth": true. Who can sign in is the
 People tab of the App Data sheet, managed in the app (Team + alerts). After changing ref/projects.json, also write it to
 the App Data sheet's "Projects seed" tab (pid, artist, title, due, items JSON) so the 8 AM due-date alerts see it.
+Personnel (Hyphen staff, admins only, second lock "hyphen" or Face ID): ref/staff.json, edited by hand when Drake asks. GitHub site only.

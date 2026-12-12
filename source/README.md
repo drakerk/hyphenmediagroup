@@ -17,9 +17,10 @@ Photos and media images come back from the published site; PDFs and demos are pu
 | Macy's dates, day sheets, people | `ref/macy_data.json` | `tools/pull_macy.py` from her own tour book |
 | Stephen's dates, day sheets, people | `ref/ss_data.json` | edit from his calendar / tracker / advances |
 | colby!'s dates | `merge.py` (colby! section) | edit from her calendar / CAA mail |
+| Zach John King's dates | `raw/cal_zjk.json` → `tools/zjk_days.py` → `ref/zjk_days.json` | re-pull zachjking@gmail.com (Calendar list_events, Dec 1 onward, all pages; save the events list as-is), run `tools/zjk_days.py`. Shows only; holds/blocks skipped; day sheets from the event descriptions; lines with $ dropped |
 | Deals (management) | `merge.py` (FEE / RUN / colby deal) and `ref/ss_deals.json` | edit from offers and memos |
 | Key dates | `ref/keydates.json` | edit (artist, date, kind, title, sub) |
-| Writes | `raw/cal_macy.json`, `raw/cal_stephen.json`, `COLBY_WRITES` in `writes.py` | re-pull calendars, run `writes.py` |
+| Writes | `raw/cal_macy.json`, `raw/cal_stephen.json`, `COLBY_WRITES` and `ZJK_WRITES` in `writes.py` (ZJK writes are "Name/Name/Name" titles on his calendar) | re-pull calendars, run `writes.py` |
 | Demos / masters | `ref/mgmt.json` → `music` | add a track entry; new audio goes in `src/media/audio/` |
 | Travel (artists' tour book bookings) | `raw/travel_{macy,stephen,colby}.json` → `ref/travel.json` | re-pull each artist's App Data Travel tab, run `tools/pull_travel.py` |
 | Merch reports | `merch.py` → `ref/merch.json`, PDFs in `src/files/` | edit, run `merch.py` |
@@ -46,3 +47,10 @@ The GitHub site opens with email sign-in (6-digit code by email), not a password
 People tab of the App Data sheet, managed in the app (Team + alerts). After changing ref/projects.json, also write it to
 the App Data sheet's "Projects seed" tab (pid, artist, title, due, items JSON) so the 8 AM due-date alerts see it.
 Personnel (Hyphen staff, admins only, second lock "hyphen" or Face ID): ref/staff.json, edited by hand when Drake asks. GitHub site only.
+
+## Zach John King (added Dec 12, 2026)
+- Artist key `zjk`. Calendar zachjking@gmail.com. Tour manager Adam (adam@hyphenmediagroup.com).
+- Demos: Drive folder 1nHBxhj_vzjPolKm_xO9N3yB7qAxL6Mj- (8 newest in the app as 128k mp3; add new ones to `ref/mgmt.json` music.zjk and `src/media/audio/`, under 10 MB each).
+- Stage plot 1TTIxrxjSjYszARkGPQCBGz2gEQWGS4LI and input list 1HB4Tyca5oEDMnMQp5F-85CeSyKNUFB2O (src/files/zjk-*.pdf).
+- Brand (ZJK_BrandBook_V3): #4EA3D0 sky blue, #E6DAC5 sand, #CDA788 tan, #AF5C37 rust; Futura Condensed Extra Bold wordmark.
+- No deals or travel tab for ZJK yet; payroll sheet stays out of the app.

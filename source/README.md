@@ -54,3 +54,8 @@ Personnel (Hyphen staff, admins only, second lock "hyphen" or Face ID): ref/staf
 - Stage plot 1TTIxrxjSjYszARkGPQCBGz2gEQWGS4LI and input list 1HB4Tyca5oEDMnMQp5F-85CeSyKNUFB2O (src/files/zjk-*.pdf).
 - Brand (ZJK_BrandBook_V3): #4EA3D0 sky blue, #E6DAC5 sand, #CDA788 tan, #AF5C37 rust; Futura Condensed Extra Bold wordmark.
 - No deals or travel tab for ZJK yet; payroll sheet stays out of the app.
+
+## Church partners (added Dec 12, 2026)
+- James River Worship (`jrw`), Lakewood Music (`lakewood`), Red Worship (`redworship`). They live ONLY under the home tile "Church partners" (#churches, #church-<key>): not in ARTISTS, the artist filters, tour dates, key dates or the music player.
+- Source of truth: `tools/churches.py` (edit it, then run it). It writes `ref/churches.json` (partners, dates, key dates, notes) and merges the church entries into `ref/projects.json` (same shared checklist backend as the artists; ids must stay stable) and `ref/mgmt.json` (marketing + Drive folders). Never re-run it without carrying over anything the refresh added to those church entries in the script.
+- Sources: Lauren Sieh's weekly "<Church> Meeting Recap" emails, Fireflies recaps ("Lakewood x Hyphen", "James River Worship - Weekly Call", "Red Worship x Hyphen", "Hyphen Team: Churches"), and the "Red Worship | Tour Launch 2027" sheet 1U3xlAGsWb1rXcjDfvplFAT8nu6S5dXlF1EoQV6grBUE. No budgets, invoices or ticket money in the app.

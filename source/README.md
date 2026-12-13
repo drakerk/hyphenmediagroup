@@ -78,3 +78,9 @@ cap (sellable cap from CAA's count), note, counts = [[label, sold], ...] oldest 
 "TICKET COUNTS: colby! - US 2027" email thread (Seamus Masterson / Jayan Fibiger) and Drake's sheet
 "colby! 2027 Headline Run - Ticket Counts" (1nWFQW1_HbIqwWeZKlyRrDkZOipGFocIGpuWZxfv8DMY). Set "updated" to the newest count's
 date. Counts only: no grosses or ticket money.
+
+## Personnel titles (Dec 12, 2026)
+ref/staff.json is the built-in staff list (locked behind the Personnel password). Admins can edit anyone's title and add
+staff members in the app (Personnel > Edit title / Add a staff member); those are saved in the App Data sheet's "Staff" tab
+(email, name, role, updatedBy, updatedAt; backend version 8, actions staffList/staffSet) and shown over the built-in list.
+Don't overwrite the Staff tab from the refresh.

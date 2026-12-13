@@ -90,3 +90,9 @@ Same site, same backend. At 1100 px and wider (src/extra.css "Desktop" block) th
 (extra desktop-only items in body.html with class "dsk": Key dates, Writes, Church partners, Personnel for admins,
 Settings), pages widen to 1200 px, Home puts the glance beside the tiles, and grids go three or four across.
 Phones and iPads in portrait keep the phone layout. It installs on a Mac from Chrome (Install) or Safari (Add to Dock).
+
+## Social growth (Marketing)
+- Source: Kayla's "ARTIST GROWTH TRACKING" sheet 10W0cMSohS3AZRjxlF2YtHupYh72IJwYYxgAFX4IAPSc (one tab per artist; week rows + "[Week Over Week Growth]" rows).
+- Refresh: Drive download_file_content with exportMimeType xlsx -> raw/growth.xlsx, then `python3 tools/social.py` -> ref/social.json, then the normal build.
+- A week is only counted once most platforms are filled in. Followers = IG, TikTok, Facebook, YouTube subs (+ HQ/second accounts). Spotify, YouTube views and Laylo/SMS show in the detail view only. Merch columns are never read.
+- App: card at the top of Marketing (follows the artist filter); #social-all and #social-<artist> for the breakdown.

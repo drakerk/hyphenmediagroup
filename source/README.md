@@ -69,3 +69,12 @@ added, approved or removed in either app shows in the other right away. Zach Joh
 guests live on this App Data sheet's Guests tab. The old macy/stephen rows on that tab are a leftover copy the app no
 longer reads; don't copy guests between sheets. Guests added in the Hyphen app get source "app", so each artist's
 daily refresh files them onto that show's invite sheet like any other app guest.
+
+## Ticket sales (Dec 12, 2026)
+ref/tix.json holds headline-run ticket counts per artist (today: colby! 2027 Headline Run). It shows as a card on Home when
+that artist is selected, a "Ticket sales" tile in Touring, and a dashboard at #tix-<artist>. Each show: date, city, venue,
+cap (sellable cap from CAA's count), note, counts = [[label, sold], ...] oldest first, where label is "YYYY-MM-DD" or
+"YYYY-MM-DD AM"/"PM" when CAA sends two counts in a day. Every show gets the same labels in the same order. Sources: CAA's
+"TICKET COUNTS: colby! - US 2027" email thread (Seamus Masterson / Jayan Fibiger) and Drake's sheet
+"colby! 2027 Headline Run - Ticket Counts" (1nWFQW1_HbIqwWeZKlyRrDkZOipGFocIGpuWZxfv8DMY). Set "updated" to the newest count's
+date. Counts only: no grosses or ticket money.

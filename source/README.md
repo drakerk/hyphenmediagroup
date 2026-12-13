@@ -84,3 +84,9 @@ ref/staff.json is the built-in staff list (locked behind the Personnel password)
 staff members in the app (Personnel > Edit title / Add a staff member); those are saved in the App Data sheet's "Staff" tab
 (email, name, role, updatedBy, updatedAt; backend version 8, actions staffList/staffSet) and shown over the built-in list.
 Don't overwrite the Staff tab from the refresh.
+
+## Desktop layout (Dec 12, 2026)
+Same site, same backend. At 1100 px and wider (src/extra.css "Desktop" block) the bottom tab bar becomes a left sidebar
+(extra desktop-only items in body.html with class "dsk": Key dates, Writes, Church partners, Personnel for admins,
+Settings), pages widen to 1200 px, Home puts the glance beside the tiles, and grids go three or four across.
+Phones and iPads in portrait keep the phone layout. It installs on a Mac from Chrome (Install) or Safari (Add to Dock).

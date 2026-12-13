@@ -49,7 +49,7 @@ the App Data sheet's "Projects seed" tab (pid, artist, title, due, items JSON) s
 Personnel (Hyphen staff, admins only, second lock "hyphen" or Face ID): ref/staff.json, edited by hand when Drake asks. GitHub site only.
 
 ## Zach John King (added Dec 12, 2026)
-- Artist key `zjk`. Calendar zachjking@gmail.com. Tour manager Adam (adam@hyphenmediagroup.com).
+- Artist key `zjk`. Calendar zachjking@gmail.com. Adam Knowles (adam@hyphenmediagroup.com) is a Day to Day Manager at Hyphen and tour-manages ZJK dates.
 - Demos: Drive folder 1nHBxhj_vzjPolKm_xO9N3yB7qAxL6Mj- (8 newest in the app as 128k mp3; add new ones to `ref/mgmt.json` music.zjk and `src/media/audio/`, under 10 MB each).
 - Stage plot 1TTIxrxjSjYszARkGPQCBGz2gEQWGS4LI and input list 1HB4Tyca5oEDMnMQp5F-85CeSyKNUFB2O (src/files/zjk-*.pdf).
 - Brand (ZJK_BrandBook_V3): #4EA3D0 sky blue, #E6DAC5 sand, #CDA788 tan, #AF5C37 rust; Futura Condensed Extra Bold wordmark.
